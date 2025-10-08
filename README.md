@@ -1,0 +1,2 @@
+# hyprlev
+HyprDots
